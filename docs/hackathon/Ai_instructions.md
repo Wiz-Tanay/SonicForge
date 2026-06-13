@@ -25,7 +25,7 @@ Before performing any task, always read:
 1. docs/hackathon/bhagvadgita.md
 2. docs/architecture/project_schema.md
 3. docs/agents/*
-4. docs/schemas/*
+4. docs/schema/*
 5. Relevant source code
 
 No implementation should contradict these documents.
